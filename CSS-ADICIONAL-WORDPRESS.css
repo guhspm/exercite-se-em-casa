@@ -1,0 +1,88 @@
+/* ================================================
+   EXERCITE-SE EM CASA — CSS ADICIONAL WORDPRESS
+   Cole em: Aparência → Personalizar → CSS Adicional
+   ================================================ */
+
+/* Reset global */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: #080808 !important;
+  overflow-x: hidden !important;
+}
+
+/* Remove limites de largura do Astra/Elementor */
+.site,
+#page,
+#content,
+.site-content,
+.site-inner,
+.inside-site-inner,
+.grid-container,
+.inside-article,
+.entry-content,
+.site-main,
+.page-header,
+.entry-header,
+h1.entry-title,
+.wp-block-html,
+.elementor-widget-container,
+.elementor-widget-html,
+.elementor-section,
+.elementor-container,
+.elementor-column,
+.elementor-column-wrap,
+.elementor-widget-wrap {
+  max-width: 100% !important;
+  width: 100% !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+/* Remove padding top/bottom do elementor */
+.elementor-section.elementor-top-section {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Remove header e nav do tema */
+.site-header,
+.main-navigation,
+#masthead,
+.ast-masthead-custom-menu,
+.ast-above-header,
+.ast-below-header {
+  display: none !important;
+}
+
+/* Remove fundo branco */
+.inside-site-inner,
+.site-inner,
+main,
+article,
+.hentry,
+.ast-article-single {
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Remove padding padrão do Astra nas páginas */
+.ast-page-builder-template .entry-content,
+.page-template-page-fullwidth .entry-content,
+.page-template-default .entry-content {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Garante que imagens dentro do site não transbordem */
+img {
+  max-width: 100%;
+  height: auto;
+}
